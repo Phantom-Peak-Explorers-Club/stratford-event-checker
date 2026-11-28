@@ -545,8 +545,8 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-11-28T07:54:11.318985+00:00",
-      "lastSuccessfulRefreshAt": "2026-11-28T07:54:16.960885+00:00",
+      "lastAttemptAt": "2026-11-28T20:09:37.533690+00:00",
+      "lastSuccessfulRefreshAt": "2026-11-28T20:09:41.578545+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     }
@@ -622,14 +622,14 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "partial-football-refresh",
-      "lastAttemptAt": "2026-11-28T07:54:07.814402+00:00",
+      "lastAttemptAt": "2026-11-28T20:09:36.924595+00:00",
       "lastSuccessfulRefreshAt": "2026-11-26T21:36:49.073966+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": "No London Stadium events found in target range; refusing to overwrite existing data"
     },
     "footballRefresh": {
-      "lastSuccessfulRefreshAt": "2026-11-28T07:54:11.318545+00:00",
-      "lastAttemptAt": "2026-11-28T07:54:08.747454+00:00",
+      "lastSuccessfulRefreshAt": "2026-11-28T20:09:37.533274+00:00",
+      "lastAttemptAt": "2026-11-28T20:09:37.398460+00:00",
       "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
       "status": "success",
       "error": null
