@@ -3,15 +3,23 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-11-29T20:49:44.831Z",
+  "attemptedAt": "2026-11-30T08:54:59.724Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": [
+        {
+          "service": "dlr",
+          "title": "DLR · Part Closure",
+          "detail": "DOCKLANDS LIGHT RAILWAY: Sunday 28 February, no service between Shadwell and Tower Gateway.",
+          "scope": "Line-wide notice; may affect journeys to Stratford",
+          "start": "2027-02-28T04:30:00.000Z",
+          "end": "2027-03-01T01:29:00.000Z"
+        },
         {
           "service": "elizabeth",
           "title": "Elizabeth line · Part Closure",
@@ -69,6 +77,14 @@
           "end": "2027-02-22T01:29:00.000Z"
         },
         {
+          "service": "jubilee",
+          "title": "Jubilee · Part Closure",
+          "detail": "JUBILEE LINE: Saturday 13, from 0100, and all day Sunday 14 February, no service between Waterloo and Stanmore. Replacement buses operate between Stonebridge Park and Stanmore via Wembley Park and between Finchley Road and Wembley Park",
+          "scope": "Line-wide notice; may affect journeys to Stratford",
+          "start": "2027-02-13T01:00:00.000Z",
+          "end": "2027-02-15T01:29:00.000Z"
+        },
+        {
           "service": "mildmay",
           "title": "Mildmay · Part Closure",
           "detail": "MILDMAY LINE: From 1930 Saturday 13 until 1200 Sunday 14 February, no service between Shepherds Bush and Willesden Junction. SOUTHERN services will not operate between Shepherds Bush and Watford Junction.",
@@ -122,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -130,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -138,7 +154,7 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +162,7 @@
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -154,7 +170,7 @@
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -162,7 +178,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -170,7 +186,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     },
@@ -178,7 +194,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-29T20:49:44.831Z",
+      "checkedAt": "2026-11-30T08:54:59.724Z",
       "error": null,
       "notices": []
     }
