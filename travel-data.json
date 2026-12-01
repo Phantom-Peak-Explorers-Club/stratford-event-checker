@@ -3,13 +3,13 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-11-30T08:54:59.724Z",
+  "attemptedAt": "2026-12-01T03:01:39.250Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": [
         {
@@ -138,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     },
@@ -154,15 +154,44 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
-      "notices": []
+      "notices": [
+        {
+          "title": "Stratford (London) Rail Station",
+          "detail": "Stratford: No Step Free Access - Step free access is not available to the northern ticket hall and Westfield shopping centre due to faulty lifts. Call us on 0343 222 1234 if you need help planning your journey.",
+          "scope": "Station or stop notice",
+          "start": "2026-11-30T12:44:00.000Z",
+          "end": "2026-12-03T01:29:00.000Z"
+        },
+        {
+          "title": "Stratford (London) Rail Station",
+          "detail": "Stratford: No Step Free Access - Step free access is not available to the northern ticket hall and Westfield shopping centre due to faulty lifts. Call us on 0343 222 1234 if you need help planning your journey.",
+          "scope": "Station or stop notice",
+          "start": "2026-12-01T00:34:00.000Z",
+          "end": "2026-12-02T01:29:00.000Z"
+        },
+        {
+          "title": "Stratford DLR Station",
+          "detail": "Stratford: No Step Free Access - Step free access is not available to the northern ticket hall and Westfield shopping centre due to faulty lifts. Call us on 0343 222 1234 if you need help planning your journey.",
+          "scope": "Station or stop notice",
+          "start": "2026-11-30T12:44:00.000Z",
+          "end": "2026-12-03T01:29:00.000Z"
+        },
+        {
+          "title": "Stratford Underground Station",
+          "detail": "Stratford: No Step Free Access - Step free access is not available to the northern ticket hall and Westfield shopping centre due to faulty lifts. Call us on 0343 222 1234 if you need help planning your journey.",
+          "scope": "Station or stop notice",
+          "start": "2026-11-30T12:44:00.000Z",
+          "end": "2026-12-03T01:29:00.000Z"
+        }
+      ]
     },
     {
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     },
@@ -170,7 +199,7 @@
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     },
@@ -178,7 +207,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     },
@@ -186,7 +215,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     },
@@ -194,7 +223,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-11-30T08:54:59.724Z",
+      "checkedAt": "2026-12-01T03:01:39.250Z",
       "error": null,
       "notices": []
     }
