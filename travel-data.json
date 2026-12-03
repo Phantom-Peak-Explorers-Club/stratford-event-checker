@@ -3,13 +3,13 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-12-02T03:24:51.672Z",
+  "attemptedAt": "2026-12-03T08:06:54.131Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": [
         {
@@ -95,14 +95,6 @@
         {
           "service": "mildmay",
           "title": "Mildmay · Part Closure",
-          "detail": "MILDMAY LINE: Saturday 20 and Sunday 21 February, no service between Gospel Oak and Richmond / Shepherds Bush via West Hampstead. A special service operates between Stratford and Willesden Junction (Low Level) via all stations to Camden Road, then South Hampstead, Kilburn High Road, Queens Park and Kensal Green. Use local buses between Willesden Junction and Shepherds Bush, and DISTRICT LINE services between Gunnersbury, Kew Gardens and Richmond. Replacement buses operate.",
-          "scope": "Line-wide notice; may affect journeys to Stratford",
-          "start": "2027-02-20T04:30:00.000Z",
-          "end": "2027-02-22T01:29:00.000Z"
-        },
-        {
-          "service": "mildmay",
-          "title": "Mildmay · Part Closure",
           "detail": "MILDMAY LINE: From 1930 Saturday 13 until 1200 Sunday 14 February, no service between Shepherds Bush and Willesden Junction. SOUTHERN services will not operate between Shepherds Bush and Watford Junction.",
           "scope": "Line-wide notice; may affect journeys to Stratford",
           "start": "2027-02-13T19:30:00.000Z",
@@ -131,6 +123,14 @@
           "scope": "Line-wide notice; may affect journeys to Stratford",
           "start": "2027-02-21T04:30:00.000Z",
           "end": "2027-02-22T01:29:00.000Z"
+        },
+        {
+          "service": "mildmay",
+          "title": "Mildmay · Part Closure",
+          "detail": "MILDMAY LINE: Saturday 20 and Sunday 21 February, no service between Gospel Oak and Richmond / Shepherds Bush via West Hampstead. A special service operates between Stratford and Willesden Junction (Low Level) via all stations to Camden Road, then South Hampstead, Kilburn High Road, Queens Park and Kensal Green. Use local buses between Willesden Junction and Shepherds Bush, and DISTRICT LINE services between Gunnersbury, Kew Gardens and Richmond. Replacement buses operate.",
+          "scope": "Line-wide notice; may affect journeys to Stratford",
+          "start": "2027-02-20T04:30:00.000Z",
+          "end": "2027-02-22T01:29:00.000Z"
         }
       ]
     },
@@ -138,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     },
@@ -154,15 +154,23 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
-      "notices": []
+      "notices": [
+        {
+          "title": "Stratford (London) Rail Station",
+          "detail": "Severe delays between Whitechapel and Shenfield and MINOR DELAYS between Heathrow Terminals 2&3 and Heathrow Terminal 5 due to earlier track fault at Stratford. Tickets are being accepted on London Underground. GOOD SERVICE on the rest of the line.  ",
+          "scope": "Station or stop notice",
+          "start": "2026-12-03T07:50:00.000Z",
+          "end": "2026-12-04T01:29:00.000Z"
+        }
+      ]
     },
     {
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     },
@@ -170,7 +178,7 @@
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     },
@@ -178,7 +186,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     },
@@ -186,7 +194,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     },
@@ -194,7 +202,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-02T03:24:51.672Z",
+      "checkedAt": "2026-12-03T08:06:54.131Z",
       "error": null,
       "notices": []
     }
