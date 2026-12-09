@@ -3,13 +3,13 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-12-08T18:58:32.525Z",
+  "attemptedAt": "2026-12-09T11:54:23.708Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": [
         {
@@ -138,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     },
@@ -154,36 +154,43 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": [
         {
-          "title": "Stratford Bus Station",
-          "detail": "Bus Stop Closed\\n  Until 01:00 09 December 2026\\n     Buses are on diversion\\n     tfl.gov.uk/bus/status",
-          "scope": "Station or stop notice",
-          "start": "2026-12-08T17:00:00.000Z",
-          "end": "2026-12-09T01:00:00.000Z"
-        },
-        {
           "title": "Stratford (London) Rail Station",
-          "detail": "MILDMAY LINE: Tuesday 8 December, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford, the 2203 and 2234 trains from Clapham Junction to Stratford, and the 2249 train from Richmond to Stratford will terminate at Willesden Junction.",
+          "detail": "MILDMAY LINE: Tuesday 8, Wednesday 9 and Thursday 10 December, after 2345 each evening, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344, or local bus routes 30, 274, 388, 393 or 488.",
           "scope": "Station or stop notice",
-          "start": "2026-12-08T21:45:00.000Z",
-          "end": "2026-12-08T23:30:00.000Z"
+          "start": "2026-12-09T23:45:00.000Z",
+          "end": "2026-12-09T23:59:00.000Z"
         },
         {
           "title": "Stratford (London) Rail Station",
           "detail": "MILDMAY LINE: Tuesday 8, Wednesday 9 and Thursday 10 December, after 2345 each evening, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344, or local bus routes 30, 274, 388, 393 or 488.",
           "scope": "Station or stop notice",
-          "start": "2026-12-08T23:45:00.000Z",
-          "end": "2026-12-08T23:59:00.000Z"
+          "start": "2026-12-10T00:00:00.000Z",
+          "end": "2026-12-10T01:29:00.000Z"
         },
         {
           "title": "Stratford (London) Rail Station",
-          "detail": "MILDMAY LINE: Tuesday 8, Wednesday 9 and Thursday 10 December, after 2345 each evening, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344, or local bus routes 30, 274, 388, 393 or 488.",
+          "detail": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, the 2129 and 2159 trains from Stratford to Richmond, and 2135 train from Stratford to Clapham Junction, terminate at Camden Road, the 2147 Clapham Junction to Stratford train will not run, the 2148 train from Richmond to Stratford and the 2203 and 2234 trains from Clapham Junction to Stratford will terminate at Willesden Junction.",
           "scope": "Station or stop notice",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T01:29:00.000Z"
+          "start": "2026-12-09T21:25:00.000Z",
+          "end": "2026-12-09T23:15:00.000Z"
+        },
+        {
+          "title": "Stratford (London) Rail Station",
+          "detail": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, after 2300, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218; Richmond to Stratford 2232; Willesden Junction to Stratford 2252. The 2249 train from Richmond to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run",
+          "scope": "Station or stop notice",
+          "start": "2026-12-09T23:00:00.000Z",
+          "end": "2026-12-09T23:59:00.000Z"
+        },
+        {
+          "title": "Stratford (London) Rail Station",
+          "detail": "MILDMAY LINE: Wednesday 9 and Thursday 10 December, after 2300, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218; Richmond to Stratford 2232; Willesden Junction to Stratford 2252. The 2249 train from Richmond to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run",
+          "scope": "Station or stop notice",
+          "start": "2026-12-10T00:00:00.000Z",
+          "end": "2026-12-10T01:29:00.000Z"
         }
       ]
     },
@@ -191,7 +198,7 @@
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     },
@@ -199,7 +206,7 @@
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     },
@@ -207,7 +214,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     },
@@ -215,7 +222,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     },
@@ -223,7 +230,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-08T18:58:32.525Z",
+      "checkedAt": "2026-12-09T11:54:23.708Z",
       "error": null,
       "notices": []
     }
