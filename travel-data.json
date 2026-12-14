@@ -3,13 +3,13 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-12-13T22:08:14.179Z",
+  "attemptedAt": "2026-12-14T14:48:42.986Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": [
         {
@@ -23,18 +23,18 @@
         {
           "service": "elizabeth",
           "title": "Elizabeth line · Part Closure",
-          "detail": "ELIZABETH LINE: Sunday 21 February, until 0740, no service between Abbey Wood / Stratford and Ealing Broadway. Trains to/from Shenfield operate to/from Liverpool Street National Rail station, not serving Whitechapel. The last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.",
-          "scope": "Line-wide notice; may affect journeys to Stratford",
-          "start": "2027-02-21T00:05:00.000Z",
-          "end": "2027-02-21T07:40:00.000Z"
-        },
-        {
-          "service": "elizabeth",
-          "title": "Elizabeth line · Part Closure",
           "detail": "ELIZABETH LINE: Sunday 14 February, from 1000, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria",
           "scope": "Line-wide notice; may affect journeys to Stratford",
           "start": "2027-02-14T10:00:00.000Z",
           "end": "2027-02-15T01:29:00.000Z"
+        },
+        {
+          "service": "elizabeth",
+          "title": "Elizabeth line · Part Closure",
+          "detail": "ELIZABETH LINE: Sunday 21 February, until 0740, no service between Abbey Wood / Stratford and Ealing Broadway. Trains to/from Shenfield operate to/from Liverpool Street National Rail station, not serving Whitechapel. The last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.",
+          "scope": "Line-wide notice; may affect journeys to Stratford",
+          "start": "2027-02-21T00:05:00.000Z",
+          "end": "2027-02-21T07:40:00.000Z"
         },
         {
           "service": "elizabeth",
@@ -138,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     },
@@ -154,15 +154,15 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": [
         {
           "title": "Stratford (London) Rail Station",
-          "detail": "MILDMAY LINE: Sunday 13 December, from 2215, no service between Camden Road and Stratford. WINDRUSH LINE services are also closed between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line), Highbury & Islington (for Caledonian Road & Barnsbury), Canonbury (St Pauls Road), Dalston Junction (for Dalston Kingsland), Hackney Central, Homerton and Hackney Wick. Some westbound journeys continue beyond Camden Road if required, serving all stations to Richmond, except Brondesbury Park, but call at Queens Park instead.",
+          "detail": "MILDMAY LINE: Monday 14, Tuesday 15, Wednesday 16 and Thursday 17 December, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.",
           "scope": "Station or stop notice",
-          "start": "2026-12-13T22:15:00.000Z",
-          "end": "2026-12-14T01:29:00.000Z"
+          "start": "2026-12-14T22:00:00.000Z",
+          "end": "2026-12-14T23:30:00.000Z"
         }
       ]
     },
@@ -170,7 +170,7 @@
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     },
@@ -178,7 +178,7 @@
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     },
@@ -186,7 +186,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     },
@@ -194,7 +194,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     },
@@ -202,7 +202,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-13T22:08:14.179Z",
+      "checkedAt": "2026-12-14T14:48:42.986Z",
       "error": null,
       "notices": []
     }
