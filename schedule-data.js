@@ -5,8 +5,8 @@ window.CALENDAR_DATA = {
   },
   "phantomPeak": {
     "sourceUrl": "https://www.phantompeak.com/tickets/?flow=lyTxE9UF",
-    "lastChecked": "15 December 2026",
-    "lastSuccessfulLiveSync": "15 December 2026",
+    "lastChecked": "16 December 2026",
+    "lastSuccessfulLiveSync": "16 December 2026",
     "liveSyncStatus": "live-calendar",
     "performances": [
       {
@@ -545,87 +545,71 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-15T13:59:18.234625+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-15T13:59:24.544196+00:00",
+      "lastAttemptAt": "2026-12-16T08:37:38.329834+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-16T08:37:41.995455+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     }
   },
   "londonStadium": {
     "sourceUrl": "https://www.london-stadium.com/events/all.html",
-    "lastChecked": "14 December 2026",
+    "lastChecked": "16 December 2026",
     "events": [
       {
         "date": "2027-02-16",
         "time": "19:45",
         "name": "West Ham United v Lincoln City",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "RFpejxru4hBQU2tcDoYOi"
+        "status": "scheduled"
       },
       {
         "date": "2027-02-21",
         "time": "12:00",
         "name": "West Ham United v Millwall",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "4oJmnBXq6fwndxVa2y2t99"
+        "status": "scheduled"
       },
       {
         "date": "2027-03-06",
         "time": "15:00",
         "name": "West Ham United v Burnley",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "7qG2gej3zdCSo4s28huA1U"
+        "status": "scheduled"
       },
       {
         "date": "2027-03-17",
         "time": "19:45",
         "name": "West Ham United v Sheffield United",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "5uv1fKks8oUKoZxdE9vQko"
+        "status": "scheduled"
       },
       {
         "date": "2027-04-03",
         "time": "15:00",
         "name": "West Ham United v Birmingham City",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "7o0zT0AuVcbUdqcUhmDGvi"
+        "status": "scheduled"
       },
       {
         "date": "2027-04-06",
         "time": "19:45",
         "name": "West Ham United v Bolton Wanderers",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "57TaOUZa5lNvfQkfiA28Cv"
+        "status": "scheduled"
       },
       {
         "date": "2027-04-17",
         "time": "15:00",
         "name": "West Ham United v Watford",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "6NxiPc1CN5Ffvug7UR2AVd"
+        "status": "scheduled"
       },
       {
         "date": "2027-05-01",
         "time": "12:30",
         "name": "West Ham United v Portsmouth",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "5Ld7aVzIXqJr3OxzV2IgNW"
+        "status": "scheduled"
       }
     ],
     "refresh": {
-      "status": "partial-football-refresh",
-      "lastAttemptAt": "2026-12-15T13:59:17.333121+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-14T14:13:21.088114+00:00",
+      "status": "success",
+      "lastAttemptAt": "2026-12-16T08:37:37.284154+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-16T08:37:38.329817+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
-      "error": "No London Stadium events found in target range; refusing to overwrite existing data"
+      "error": null
     },
     "footballRefresh": {
       "lastSuccessfulRefreshAt": "2026-12-15T13:59:18.234231+00:00",
