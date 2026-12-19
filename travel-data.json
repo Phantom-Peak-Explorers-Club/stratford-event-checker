@@ -3,13 +3,13 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-12-19T12:41:31.364Z",
+  "attemptedAt": "2026-12-19T21:37:48.196Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": [
         {
@@ -138,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     },
@@ -154,15 +154,23 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
-      "notices": []
+      "notices": [
+        {
+          "title": "Stratford Underground Station",
+          "detail": "Central Line: Severe delays between North Acton and West Ruislip / Ealing Broadway, Leytonstone and Epping / Hainault via Newbury Park, and MINOR DELAYS on the rest of the line due to an earlier points failure at Newbury Park. Tickets are being accepted on London Buses. ",
+          "scope": "Station or stop notice",
+          "start": "2026-12-19T20:03:00.000Z",
+          "end": "2026-12-20T01:29:00.000Z"
+        }
+      ]
     },
     {
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     },
@@ -170,7 +178,7 @@
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     },
@@ -178,7 +186,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     },
@@ -186,7 +194,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     },
@@ -194,7 +202,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-19T12:41:31.364Z",
+      "checkedAt": "2026-12-19T21:37:48.196Z",
       "error": null,
       "notices": []
     }
