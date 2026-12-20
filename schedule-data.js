@@ -545,87 +545,71 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-20T05:07:15.706567+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-20T05:07:19.364354+00:00",
+      "lastAttemptAt": "2026-12-20T12:23:54.366578+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-20T12:23:57.384359+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     }
   },
   "londonStadium": {
     "sourceUrl": "https://www.london-stadium.com/events/all.html",
-    "lastChecked": "19 December 2026",
+    "lastChecked": "20 December 2026",
     "events": [
       {
         "date": "2027-02-16",
         "time": "19:45",
         "name": "West Ham United v Lincoln City",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "RFpejxru4hBQU2tcDoYOi"
+        "status": "scheduled"
       },
       {
         "date": "2027-02-21",
         "time": "12:00",
         "name": "West Ham United v Millwall",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "4oJmnBXq6fwndxVa2y2t99"
+        "status": "scheduled"
       },
       {
         "date": "2027-03-06",
         "time": "15:00",
         "name": "West Ham United v Burnley",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "7qG2gej3zdCSo4s28huA1U"
+        "status": "scheduled"
       },
       {
         "date": "2027-03-17",
         "time": "19:45",
         "name": "West Ham United v Sheffield United",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "5uv1fKks8oUKoZxdE9vQko"
+        "status": "scheduled"
       },
       {
         "date": "2027-04-03",
         "time": "15:00",
         "name": "West Ham United v Birmingham City",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "7o0zT0AuVcbUdqcUhmDGvi"
+        "status": "scheduled"
       },
       {
         "date": "2027-04-06",
         "time": "19:45",
         "name": "West Ham United v Bolton Wanderers",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "57TaOUZa5lNvfQkfiA28Cv"
+        "status": "scheduled"
       },
       {
         "date": "2027-04-17",
         "time": "15:00",
         "name": "West Ham United v Watford",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "6NxiPc1CN5Ffvug7UR2AVd"
+        "status": "scheduled"
       },
       {
         "date": "2027-05-01",
         "time": "12:30",
         "name": "West Ham United v Portsmouth",
-        "status": "scheduled",
-        "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
-        "fixtureId": "5Ld7aVzIXqJr3OxzV2IgNW"
+        "status": "scheduled"
       }
     ],
     "refresh": {
-      "status": "partial-football-refresh",
-      "lastAttemptAt": "2026-12-20T05:07:14.677213+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-19T21:22:52.015819+00:00",
+      "status": "success",
+      "lastAttemptAt": "2026-12-20T12:23:53.556105+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-20T12:23:54.366556+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
-      "error": "No London Stadium events found in target range; refusing to overwrite existing data"
+      "error": null
     },
     "footballRefresh": {
       "lastSuccessfulRefreshAt": "2026-12-20T05:07:15.706159+00:00",
