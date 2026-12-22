@@ -3,13 +3,13 @@
     "start": "2027-02-12",
     "end": "2027-05-23"
   },
-  "attemptedAt": "2026-12-22T14:31:04.292Z",
+  "attemptedAt": "2026-12-22T23:29:04.192Z",
   "groups": [
     {
       "id": "rail",
       "label": "Central, Jubilee, Elizabeth line, DLR and Mildmay",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": [
         {
@@ -138,7 +138,7 @@
       "id": "buses0",
       "label": "Bus routes 104, 108, 158, 238, 241, 25, 257, 262, 276, 308, 339, 388, 425, 473, 678, 69",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": []
     },
@@ -146,7 +146,7 @@
       "id": "buses1",
       "label": "Bus routes 86, 97, D8, N205, N25, N8, N86",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": []
     },
@@ -154,39 +154,23 @@
       "id": "stratford",
       "label": "Stratford station and both bus stations",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
-      "notices": [
-        {
-          "title": "Stratford DLR Station",
-          "detail": "Docklands Light Railway: Minor delays between Canning town and Stratford International while we fix a faulty train at Stratford High Street. GOOD SERVICE on all other routes.  ",
-          "scope": "Station or stop notice",
-          "start": "2026-12-22T13:52:00.000Z",
-          "end": "2026-12-23T01:29:00.000Z"
-        }
-      ]
+      "notices": []
     },
     {
       "id": "international",
       "label": "Stratford International DLR",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
-      "notices": [
-        {
-          "title": "Stratford International DLR Station",
-          "detail": "Docklands Light Railway: Minor delays between Canning town and Stratford International while we fix a faulty train at Stratford High Street. GOOD SERVICE on all other routes.  ",
-          "scope": "Station or stop notice",
-          "start": "2026-12-22T13:52:00.000Z",
-          "end": "2026-12-23T01:29:00.000Z"
-        }
-      ]
+      "notices": []
     },
     {
       "id": "490002268YY",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": []
     },
@@ -194,7 +178,7 @@
       "id": "490002268ZZ",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": []
     },
@@ -202,7 +186,7 @@
       "id": "490018554C",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": []
     },
@@ -210,7 +194,7 @@
       "id": "490018554E",
       "label": "Stratford International bus stop",
       "status": "success",
-      "checkedAt": "2026-12-22T14:31:04.292Z",
+      "checkedAt": "2026-12-22T23:29:04.192Z",
       "error": null,
       "notices": []
     }
