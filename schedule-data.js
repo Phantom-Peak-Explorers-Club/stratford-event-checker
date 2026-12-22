@@ -5,8 +5,8 @@ window.CALENDAR_DATA = {
   },
   "phantomPeak": {
     "sourceUrl": "https://www.phantompeak.com/tickets/?flow=lyTxE9UF",
-    "lastChecked": "21 December 2026",
-    "lastSuccessfulLiveSync": "21 December 2026",
+    "lastChecked": "22 December 2026",
+    "lastSuccessfulLiveSync": "22 December 2026",
     "liveSyncStatus": "live-calendar",
     "performances": [
       {
@@ -545,15 +545,15 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-21T15:29:38.670043+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-21T15:29:41.706329+00:00",
+      "lastAttemptAt": "2026-12-22T00:39:50.042084+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-22T00:39:53.013639+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     }
   },
   "londonStadium": {
     "sourceUrl": "https://www.london-stadium.com/events/all.html",
-    "lastChecked": "21 December 2026",
+    "lastChecked": "22 December 2026",
     "events": [
       {
         "date": "2027-02-16",
@@ -606,8 +606,8 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-21T15:29:37.947213+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-21T15:29:38.670020+00:00",
+      "lastAttemptAt": "2026-12-22T00:39:49.428125+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-22T00:39:50.042064+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     },
