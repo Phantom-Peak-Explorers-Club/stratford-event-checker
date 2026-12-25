@@ -5,8 +5,8 @@ window.CALENDAR_DATA = {
   },
   "phantomPeak": {
     "sourceUrl": "https://www.phantompeak.com/tickets/?flow=lyTxE9UF",
-    "lastChecked": "24 December 2026",
-    "lastSuccessfulLiveSync": "24 December 2026",
+    "lastChecked": "25 December 2026",
+    "lastSuccessfulLiveSync": "25 December 2026",
     "liveSyncStatus": "live-calendar",
     "performances": [
       {
@@ -545,8 +545,8 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-24T22:59:04.816067+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-24T22:59:08.696367+00:00",
+      "lastAttemptAt": "2026-12-25T06:07:31.897578+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-25T06:07:37.151614+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     }
@@ -622,14 +622,14 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "partial-football-refresh",
-      "lastAttemptAt": "2026-12-24T22:59:03.517101+00:00",
+      "lastAttemptAt": "2026-12-25T06:07:30.811895+00:00",
       "lastSuccessfulRefreshAt": "2026-12-24T13:57:29.126788+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": "No London Stadium events found in target range; refusing to overwrite existing data"
     },
     "footballRefresh": {
-      "lastSuccessfulRefreshAt": "2026-12-24T22:59:04.815504+00:00",
-      "lastAttemptAt": "2026-12-24T22:59:04.097681+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-25T06:07:31.897081+00:00",
+      "lastAttemptAt": "2026-12-25T06:07:31.711281+00:00",
       "sourceUrl": "https://www.whufc.com/en/matches/mens-team/fixtures",
       "status": "success",
       "error": null
