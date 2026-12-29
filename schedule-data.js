@@ -545,8 +545,8 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-29T07:13:37.110259+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-29T07:13:40.799122+00:00",
+      "lastAttemptAt": "2026-12-29T20:00:27.064370+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-29T20:00:30.007667+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     }
@@ -606,8 +606,8 @@ window.CALENDAR_DATA = {
     ],
     "refresh": {
       "status": "success",
-      "lastAttemptAt": "2026-12-29T07:13:36.334283+00:00",
-      "lastSuccessfulRefreshAt": "2026-12-29T07:13:37.110237+00:00",
+      "lastAttemptAt": "2026-12-29T20:00:26.359381+00:00",
+      "lastSuccessfulRefreshAt": "2026-12-29T20:00:27.064349+00:00",
       "monitoringStartedAt": "2026-09-06T11:41:21.704852+00:00",
       "error": null
     },
